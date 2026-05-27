@@ -1,0 +1,62 @@
+/* =========================
+   GLOBAL MOBILE FIX
+========================= */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* IMAGES */
+
+img {
+
+  max-width: 100%;
+  height: auto;
+}
+
+/* IFRAME */
+
+iframe {
+
+  max-width: 100%;
+}
+
+/* SECTION WIDTH FIX */
+
+section,
+div {
+
+  max-width: 100%;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background: #0b0000 !important;
+}
+
+app-root {
+  display: block;
+  min-height: 100vh;
+  background: #0b0000 !important;
+}
+
+h1,
+h2,
+h3 {
+
+  word-break: break-word;
+
+  text-align: center;
+}

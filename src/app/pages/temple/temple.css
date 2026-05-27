@@ -1,0 +1,636 @@
+/* =========================
+   TEMPLE PAGE
+========================= */
+
+.temple-page {
+
+  width: 100%;
+
+  min-height: 100vh;
+
+  background: #1b0000;
+
+  padding: 30px 40px 80px;
+
+  box-sizing: border-box;
+}
+
+/* =========================
+   PAGE HEADING
+========================= */
+
+.temple-page h1 {
+
+  color: gold;
+
+  text-align: center;
+
+  font-size: 52px;
+
+  margin-top: 20px;
+
+  margin-bottom: 45px;
+
+  text-shadow: 0 0 15px rgba(255,215,0,0.7);
+}
+
+/* =========================
+   TOP IMAGES SECTION
+========================= */
+
+.temple-images {
+
+  width: 100%;
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 35px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 35px;
+}
+
+/* =========================
+   IMAGE BOX
+========================= */
+
+.temple-image-box {
+
+  width: 46%;
+
+  background: rgba(255,255,255,0.04);
+
+  border: 4px solid gold;
+
+  border-radius: 22px;
+
+  overflow: hidden;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.25);
+
+  transition: 0.3s ease;
+}
+
+.temple-image-box:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 0 35px rgba(255,215,0,0.35);
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.temple-image-box img {
+
+  width: 100%;
+
+  height: auto;
+
+  display: block;
+
+  object-fit: contain;
+
+  background: #000;
+}
+
+/* =========================
+   IMAGE TITLE
+========================= */
+
+.image-title {
+
+  width: 100%;
+
+  background: rgba(0,0,0,0.75);
+
+  color: gold;
+
+  text-align: center;
+
+  padding: 18px 10px;
+
+  font-size: 34px;
+
+  font-weight: bold;
+
+  text-shadow: 0 0 10px rgba(255,215,0,0.4);
+}
+
+/* =========================
+   HISTORY BOX
+========================= */
+
+.history-box {
+
+  max-width: 1300px;
+
+  margin: auto;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 3px solid gold;
+
+  border-radius: 25px;
+
+  padding: 45px;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.2);
+
+  margin-bottom: 30px;
+}
+
+/* =========================
+   HISTORY TEXT
+========================= */
+
+.history-box p {
+
+  color: white;
+
+  font-size: 24px;
+
+  line-height: 2.1;
+
+  margin-bottom: 30px;
+
+  text-align: justify;
+}
+
+/* =========================
+   FESTIVAL SECTION
+========================= */
+
+.festival-section {
+
+  width: 100%;
+
+  padding: 30px 20px 20px;
+
+  background: #180000;
+
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+/* =========================
+   FESTIVAL HEADING
+========================= */
+
+.festival-section h2 {
+
+  color: gold;
+
+  font-size: 44px;
+
+  margin-bottom: 40px;
+
+  text-shadow: 0 0 12px rgba(255,215,0,0.5);
+}
+
+/* =========================
+   FESTIVAL BOX
+========================= */
+
+.festival-box {
+
+  max-width: 1200px;
+
+  margin: auto;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 2px solid gold;
+
+  border-radius: 25px;
+
+  padding: 45px;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.2);
+}
+
+/* =========================
+   FESTIVAL TEXT
+========================= */
+
+.festival-box p {
+
+  color: white;
+
+  font-size: 24px;
+
+  line-height: 2;
+
+  margin-bottom: 24px;
+
+  text-align: left;
+}
+
+/* =========================
+   AARTI SECTION
+========================= */
+
+.aarti-section {
+
+  width: 100%;
+
+  display: flex;
+
+  gap: 35px;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  margin-top: 20px;
+
+  margin-bottom: 20px;
+}
+
+/* =========================
+   AARTI BOX
+========================= */
+
+.aarti-box {
+
+  width: 48%;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 3px solid gold;
+
+  border-radius: 25px;
+
+  padding: 35px;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.2);
+}
+
+/* =========================
+   AARTI HEADING
+========================= */
+
+.aarti-box h2 {
+
+  color: gold;
+
+  text-align: center;
+
+  font-size: 36px;
+
+  margin-bottom: 35px;
+}
+
+/* =========================
+   AARTI TEXT
+========================= */
+
+.aarti-box p {
+
+  color: white;
+
+  font-size: 23px;
+
+  line-height: 2;
+
+  text-align: center;
+}
+
+/* =========================
+   TEMPLE ADDRESS SECTION
+========================= */
+
+.temple-address-section {
+
+  width: 100%;
+
+  padding: 30px 20px;
+
+  background: #220000;
+
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+/* =========================
+   ADDRESS HEADING
+========================= */
+
+.temple-address-section h2 {
+
+  color: gold;
+
+  font-size: 42px;
+
+  margin-bottom: 35px;
+
+  text-shadow: 0 0 10px rgba(255,215,0,0.5);
+}
+
+/* =========================
+   ADDRESS BOX
+========================= */
+
+.address-box {
+
+  max-width: 900px;
+
+  margin: auto;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 2px solid gold;
+
+  border-radius: 25px;
+
+  padding: 40px;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.2);
+}
+
+/* =========================
+   ADDRESS TEXT
+========================= */
+
+.address-box p {
+
+  color: white;
+
+  font-size: 26px;
+
+  line-height: 2;
+
+  margin-bottom: 18px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .temple-page {
+
+    padding: 25px 15px 50px;
+  }
+
+  .temple-page h1 {
+
+    font-size: 36px;
+
+    margin-bottom: 30px;
+  }
+
+  .temple-images {
+
+    gap: 25px;
+  }
+
+  .temple-image-box {
+
+    width: 100%;
+  }
+
+  .image-title {
+
+    font-size: 26px;
+
+    padding: 15px 10px;
+  }
+
+  .history-box {
+
+    padding: 22px;
+  }
+
+  .history-box p {
+
+    font-size: 18px;
+
+    line-height: 1.9;
+  }
+
+  .festival-section h2 {
+
+    font-size: 32px;
+  }
+
+  .festival-box {
+
+    padding: 25px;
+  }
+
+  .festival-box p {
+
+    font-size: 18px;
+  }
+
+  .aarti-section {
+
+    flex-direction: column;
+  }
+
+  .aarti-box {
+
+    width: 100%;
+
+    padding: 22px;
+  }
+
+  .aarti-box h2 {
+
+    font-size: 28px;
+  }
+
+  .aarti-box p {
+
+    font-size: 18px;
+  }
+
+  .temple-address-section h2 {
+
+    font-size: 32px;
+  }
+
+  .address-box {
+
+    padding: 25px;
+  }
+
+  .address-box p {
+
+    font-size: 18px;
+  }
+}
+
+/* =========================
+   KULDEVI SECTION
+========================= */
+
+.kuldevi-section {
+
+  width: 100%;
+
+  padding: 60px 20px;
+
+  background: #180000;
+
+  box-sizing: border-box;
+}
+
+/* HEADING */
+
+.kuldevi-section h2 {
+
+  color: gold;
+
+  text-align: center;
+
+  font-size: 42px;
+
+  line-height: 1.5;
+
+  margin-bottom: 40px;
+
+  text-shadow: 0 0 12px rgba(255,215,0,0.5);
+}
+
+/* BOX */
+
+.kuldevi-box {
+
+  max-width: 1300px;
+
+  margin: auto;
+
+  display: flex;
+
+  gap: 40px;
+
+  align-items: center;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 2px solid gold;
+
+  border-radius: 25px;
+
+  padding: 35px;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.2);
+}
+
+/* IMAGE */
+
+.kuldevi-image {
+
+  flex: 1;
+}
+
+.kuldevi-image img {
+
+  width: 100%;
+
+  height: auto;
+
+  display: block;
+
+  border-radius: 20px;
+
+  border: 3px solid gold;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.25);
+
+  object-fit: contain;
+
+  background: #000;
+}
+
+/* CONTENT */
+
+.kuldevi-content {
+
+  flex: 1;
+}
+
+.kuldevi-content p {
+
+  color: white;
+
+  font-size: 24px;
+
+  line-height: 2;
+
+  margin-bottom: 25px;
+
+  text-align: justify;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .kuldevi-section {
+
+    padding: 40px 15px;
+  }
+
+  .kuldevi-section h2 {   
+
+    font-size: 28px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;    
+  }
+
+  .kuldevi-box {
+
+    flex-direction: column;
+
+    gap: 25px;
+
+    padding: 20px;
+  }
+
+  .kuldevi-image {
+
+    width: 100%;
+  }
+
+  .kuldevi-image img {
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+  }
+
+  .kuldevi-content {
+
+    width: 100%;
+  }
+
+  .kuldevi-content p {
+
+    font-size: 18px;
+
+    line-height: 1.9;
+  }
+}
+
+
+  

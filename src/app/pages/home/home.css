@@ -1,0 +1,336 @@
+body {
+
+  margin: 0;
+  padding: 0;
+
+  background: #2b0000;
+
+  font-family: Arial, sans-serif;
+
+  overflow-x: hidden;
+}
+
+/* =========================
+   PREMIUM BANNER
+========================= */
+
+.main-banner {
+
+  width: 100%;
+
+  height: 650px;
+
+  overflow: hidden;
+
+  border-bottom: 5px solid gold;
+}
+
+/* BANNER IMAGE */
+
+.main-banner img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  filter: brightness(55%);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-banner {
+
+  width: 100%;
+
+  display: flex;
+
+  gap: 0;
+}
+
+/* =========================
+   IMAGE BOX
+========================= */
+
+.image-box {
+
+  width: 50%;
+
+  background: #000;
+
+  border: 5px solid gold;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.image-box .god-title {
+
+  width: 100%;
+
+  background: #3b0000;
+
+  color: gold;
+
+  text-align: center;
+
+  font-size: 30px;
+
+  font-weight: bold;
+
+  padding: 16px 10px;
+
+  border-bottom: 3px solid gold;
+
+  box-sizing: border-box;
+
+  text-shadow: 0 0 10px rgba(255,215,0,0.4);
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.image-box img {
+
+  width: 100%;
+
+  height: 650px;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+/* =========================
+   MOVING TEXT
+========================= */
+
+.bottom-moving-text {
+
+  width: 100%;
+
+  height: 45px;
+
+  background: rgba(0,0,0,0.75);
+
+  overflow: hidden;
+
+  display: flex;
+
+  align-items: center;
+
+  position: relative;
+}
+
+/* TEXT */
+
+.bottom-moving-text span {
+
+  color: gold;
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+  white-space: nowrap;
+
+  position: absolute;
+
+  animation: moveText 15s linear infinite;
+}
+
+/* ANIMATION */
+
+@keyframes moveText {
+
+  from {
+
+    transform: translateX(100%);
+  }
+
+  to {
+
+    transform: translateX(-100%);
+  }
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+
+  width: 100%;
+
+  background: #1b0000;
+
+  padding: 80px 40px;
+
+  box-sizing: border-box;
+
+  text-align: center;
+}
+
+/* ABOUT CONTENT */
+
+.about-content {
+
+  max-width: 1100px;
+
+  margin: auto;
+}
+
+/* HEADING */
+
+.about-content h2 {
+
+  color: gold;
+
+  font-size: 46px;
+
+  margin-bottom: 40px;
+
+  text-shadow: 0 0 12px rgba(255,215,0,0.5);
+}
+
+/* PARAGRAPH */
+
+.about-content p {
+
+  color: white;
+
+  font-size: 24px;
+
+  line-height: 2;
+
+  margin-bottom: 30px;
+
+  text-align: justify;
+}
+
+/* FINAL LINE */
+
+.about-content h3 {
+
+  color: gold;
+
+  font-size: 32px;
+
+  margin-top: 50px;
+
+  text-shadow: 0 0 10px rgba(255,215,0,0.7);
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  /* BANNER */
+
+  .main-banner {
+
+    height: auto;
+  }
+
+  .main-banner img {
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+  }
+
+  /* HERO SECTION */
+
+  .hero-banner {
+
+    flex-direction: column;
+  }
+
+  /* IMAGE BOX */
+
+  .image-box {
+
+    width: 100%;
+
+    margin-bottom: 20px;
+
+    border-width: 4px;
+  }
+
+  /* TITLE */
+
+  .image-box .god-title {
+
+    font-size: 24px;
+
+    line-height: 1.5;
+
+    padding: 12px 10px;
+  }
+
+  /* IMAGE */
+
+  .image-box img {
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+  }
+
+  /* MOVING TEXT */
+
+  .bottom-moving-text {
+
+    height: 38px;
+  }
+
+  .bottom-moving-text span {
+
+    font-size: 18px;
+  }
+
+  /* ABOUT SECTION */
+
+  .about-section {
+
+    padding: 50px 20px;
+  }
+
+  .about-content h2 {
+
+    font-size: 34px;
+
+    line-height: 1.4;
+  }
+
+  .about-content p {
+
+    font-size: 19px;
+
+    line-height: 1.9;
+  }
+
+  .about-content h3 {
+
+    font-size: 24px;
+
+    line-height: 1.6;
+  }
+}

@@ -1,0 +1,283 @@
+.main-navbar {
+
+  width: 100%;
+
+  background: #220000;
+
+  border-bottom: 2px solid gold;
+
+  padding: 15px 25px;
+
+  box-sizing: border-box;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 999;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.navbar-top {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+
+  color: gold;
+
+  font-size: 28px;
+
+  font-weight: bold;
+
+  text-shadow: 0 0 10px rgba(255,215,0,0.4);
+
+  cursor: pointer;
+
+  line-height: 1.4;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.nav-links {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 25px;
+
+  list-style: none;
+
+  margin-top: 15px;
+
+  margin-bottom: 0;
+
+  padding-left: 0;
+
+  flex-wrap: wrap;
+}
+
+/* MENU ITEMS */
+
+.nav-links li,
+.dropbtn {
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 20px;
+
+  transition: 0.3s ease;
+
+  text-decoration: none;
+}
+
+.nav-links li:hover,
+.dropbtn:hover {
+
+  color: gold;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.dropdown {
+
+  position: relative;
+}
+
+.dropdown-content {
+
+  display: none;
+
+  position: absolute;
+
+  top: 35px;
+
+  left: 0;
+
+  min-width: 260px;
+
+  background: #2a0000;
+
+  border: 1px solid gold;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow: 0 0 15px rgba(255,215,0,0.2);
+}
+
+.dropdown-content a {
+
+  display: block;
+
+  padding: 12px 15px;
+
+  color: white;
+
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.dropdown-content a:hover {
+
+  background: gold;
+
+  color: #220000;
+}
+
+.dropdown:hover .dropdown-content {
+
+  display: block;
+}
+
+/* =========================
+   MENU TOGGLE
+========================= */
+
+.menu-toggle {
+
+  display: none;
+
+  color: gold;
+
+  font-size: 34px;
+
+  cursor: pointer;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .main-navbar {
+
+    padding: 12px 15px;
+  }
+
+  /* TOP BAR */
+
+  .navbar-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+  }
+
+  /* LOGO */
+
+  .logo {
+
+    width: 75%;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+
+    color: gold;
+
+    font-weight: bold;
+  }
+
+  /* MENU BUTTON */
+
+  .menu-toggle {
+
+    display: block;
+
+    font-size: 32px;
+
+    color: gold;
+
+    cursor: pointer;
+  }
+
+  /* MENU */
+
+  .nav-links {
+
+    display: none;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 18px;
+
+    width: 100%;
+
+    background: #220000;
+
+    padding: 20px 0;
+
+    margin-top: 18px;
+
+    border-top: 1px solid rgba(255,215,0,0.3);
+  }
+
+  .nav-links.active {
+
+    display: flex;
+  }
+
+  .nav-links li,
+  .dropbtn {
+
+    font-size: 20px;
+
+    text-align: center;
+  }
+
+  /* DROPDOWN */
+
+  .dropdown {
+
+    width: 100%;
+
+    text-align: center;
+  }
+
+  .dropdown-content {
+
+    position: static;
+
+    width: 100%;
+
+    margin-top: 10px;
+
+    background: #2a0000;
+
+    border: 1px solid gold;
+  }
+
+  .dropdown-content a {
+
+    font-size: 16px;
+  }
+}

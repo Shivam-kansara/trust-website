@@ -1,0 +1,443 @@
+.chhand-page {
+  width: 100%;
+  min-height: 100vh;
+  background: radial-gradient(circle, #2a0000, #0b0000);
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* =========================
+   MAIN TITLE
+========================= */
+
+.chhand-page h1 {
+  color: gold;
+  text-align: center;
+  font-size: 46px;
+  margin-bottom: 35px;
+  text-shadow: 0 0 15px rgba(255,215,0,0.4);
+}
+
+/* =========================
+   MAIN CONTENT BOX
+========================= */
+
+.chhand-box {
+  max-width: 1200px;
+  margin: auto;
+
+  background: rgba(255,255,255,0.06);
+
+  border: 1px solid gold;
+
+  border-radius: 20px;
+
+  padding: 40px;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.2);
+}
+
+.chhand-box p {
+  color: white;
+  font-size: 22px;
+  line-height: 2.2;
+  margin-bottom: 25px;
+  text-align: justify;
+}
+
+.chhand-box ul {
+  padding-left: 25px;
+}
+
+.chhand-box li {
+  color: white;
+  font-size: 21px;
+  line-height: 2.1;
+  margin-bottom: 18px;
+}
+
+/* =========================
+   VIDEO SECTION
+========================= */
+
+.video-page {
+  width: 100%;
+  padding: 40px 0 20px;
+  box-sizing: border-box;
+  background: transparent;
+}
+
+.video-page h2 {
+  color: gold;
+  font-size: 42px;
+  margin-bottom: 35px;
+  text-shadow: 0 0 12px rgba(255,215,0,0.4);
+  text-align: center;
+}
+
+.video-wrapper {
+  max-width: 1200px;
+
+  margin: auto;
+
+  background: rgba(255,255,255,0.06);
+
+  border: 1px solid gold;
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.2);
+}
+
+.video-container {
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 30px;
+
+  max-width: 1300px;
+  margin: auto;
+}
+
+.video-container iframe {
+  width: 380px;
+  height: 230px;
+
+  border-radius: 18px;
+
+  border: 2px solid gold;
+
+  box-shadow: 0 0 30px rgba(255,215,0,0.25);
+
+  background: #000;
+
+  transition: 0.3s ease;
+}
+
+.video-container iframe:hover {
+  transform: scale(1.03);
+
+  box-shadow: 0 0 40px rgba(255,215,0,0.4);
+}
+
+/* =========================
+   MEMBERS SECTION
+========================= */
+
+.members-section {
+
+  width: 100%;
+
+  padding: 25px 20px 10px;
+
+  box-sizing: border-box;
+}
+
+.members-box {
+
+  max-width: 1200px;
+
+  margin: auto;
+
+  background: rgba(255,255,255,0.06);
+
+  border: 1px solid gold;
+
+  border-radius: 24px;
+
+  padding: 20px 35px 15px;
+
+  text-align: center;
+
+  box-shadow: 0 0 30px rgba(255,215,0,0.2);
+}
+
+/* =========================
+   MEMBERS HEADING
+========================= */
+
+.members-box h2 {
+
+  color: gold;
+
+  font-size: 54px;
+
+  margin-bottom: 20px;
+
+  text-shadow: 0 0 15px rgba(255,215,0,0.4);
+}
+
+/* =========================
+   MEMBERS PARAGRAPH
+========================= */
+
+.members-box p {
+
+  color: white;
+
+  font-size: 28px;
+
+  line-height: 1.9;
+
+  margin-bottom: 35px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.member-buttons {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 35px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 10px;
+}
+
+/* =========================
+   BUTTON LINKS
+========================= */
+
+.member-buttons a {
+
+  text-decoration: none;
+
+  color: gold;
+
+  font-size: 28px;
+
+  font-weight: bold;
+
+  padding: 22px 40px;
+
+  border-radius: 20px;
+
+  border: 2px solid gold;
+
+  background: rgba(255,215,0,0.08);
+
+  transition: 0.3s ease;
+
+  box-shadow: 0 0 20px rgba(255,215,0,0.15);
+}
+
+.member-buttons a:hover {
+
+  background: gold;
+
+  color: #2a0000;
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 0 35px rgba(255,215,0,0.4);
+}
+/* =========================
+   PDF SECTION
+========================= */
+
+.pdf-section {
+
+  width: 100%;
+
+  padding: 30px 20px;
+
+  box-sizing: border-box;
+}
+
+.pdf-box {
+
+  max-width: 1000px;
+
+  margin: auto;
+
+  background: rgba(255,255,255,0.06);
+
+  border: 1px solid gold;
+
+  border-radius: 24px;
+
+  padding: 35px;
+
+  text-align: center;
+
+  box-shadow: 0 0 30px rgba(255,215,0,0.2);
+}
+
+.pdf-box h2 {
+
+  color: gold;
+
+  font-size: 42px;
+
+  margin-bottom: 20px;
+
+  text-shadow: 0 0 15px rgba(255,215,0,0.4);
+}
+
+.pdf-box p {
+
+  color: white;
+
+  font-size: 24px;
+
+  line-height: 2;
+
+  margin-bottom: 35px;
+}
+
+.pdf-buttons {
+
+  display: flex;
+
+  justify-content: center;
+  
+  gap: 30px;
+
+  flex-wrap: wrap;
+}
+
+.pdf-buttons a {
+
+  display: inline-block;
+
+  text-decoration: none;
+
+  color: gold;
+
+  font-size: 26px;
+
+  font-weight: bold;
+
+  padding: 18px 35px;
+
+  border: 2px solid gold;
+
+  border-radius: 18px;
+
+  background: rgba(255,215,0,0.08);
+
+  transition: 0.3s ease;
+}
+
+.pdf-buttons a:hover {
+
+  background: gold;
+
+  color: #2a0000;
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 0 30px rgba(255,215,0,0.4);
+}
+
+.pdf-box a:hover {
+
+  background: gold;
+
+  color: #2a0000;
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 0 30px rgba(255,215,0,0.4);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .pdf-box h2 {
+
+    font-size: 32px;
+  }
+
+  .pdf-box p {
+
+    font-size: 20px;
+  }
+
+  .pdf-box a {
+
+    width: 100%;
+
+    font-size: 22px;
+  }
+
+}
+/* =========================
+   FOOTER NOTE
+========================= */
+
+.info-note {
+
+  text-align: center;
+
+  color: rgba(255,255,255,0.7);
+
+  font-size: 20px;
+
+  margin-top: 8px;
+
+  padding-bottom: 0px;
+
+  font-style: italic;
+
+  letter-spacing: 1px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .chhand-page h1 {
+    font-size: 34px;
+  }
+
+  .chhand-box {
+    padding: 20px;
+  }
+
+  .chhand-box p,
+  .chhand-box li {
+    font-size: 18px;
+  }
+
+  .video-page h2 {
+    font-size: 32px;
+  }
+
+  .video-container iframe {
+    width: 100%;
+    height: 220px;
+  }
+
+  .members-box {
+    padding: 25px 18px;
+  }
+
+  .members-box h2 {
+    font-size: 38px;
+  }
+
+  .members-box p {
+    font-size: 22px;
+  }
+
+  .member-buttons a {
+
+    width: 100%;
+
+    font-size: 22px;
+  }
+
+}

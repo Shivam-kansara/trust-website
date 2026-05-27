@@ -1,0 +1,272 @@
+
+  /* =========================
+    GLOBAL FIX
+  ========================= */
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0b0000;
+    overflow-x: hidden;
+  }
+
+  /* =========================
+    CONTACT PAGE
+  ========================= */
+
+  .contact-page {
+    width: 100%;
+    min-height: 100vh;
+    background: radial-gradient(circle, #2a0000, #0b0000);
+    padding: 40px 20px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  /* TITLE */
+  .contact-page h1 {
+    color: gold;
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 12px rgba(255, 215, 0, 0.4);
+  }
+
+  /* =========================
+    PARAGRAPH
+  ========================= */
+
+  .trustee-note {
+    color: white;
+    font-size: 20px;
+    line-height: 2;
+    margin-bottom: 35px;
+    opacity: 0.9;
+  }
+
+  /* =========================
+    TRUSTEE CARDS
+  ========================= */
+
+  .trustee-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  .trustee-card {
+    width: 300px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,215,0,0.7);
+    box-shadow: 0 0 25px rgba(255,215,0,0.2);
+    border-radius: 20px;
+    padding: 20px;
+    transition: 0.3s ease;
+  }
+
+  .trustee-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 35px rgba(255,215,0,0.35);
+  }
+
+  .trustee-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background: #000;
+    border-radius: 15px;
+    margin-bottom: 10px;
+  }
+
+  .trustee-card h3 {
+    color: gold;
+  }
+
+  .trustee-phone {
+    color: #ffd700;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    display: inline-block;
+
+    background: rgba(255, 215, 0, 0.1);
+    padding: 8px 12px;
+    border-radius: 10px;
+
+    border: 1px solid rgba(255, 215, 0, 0.4);
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+  }
+
+  /* =========================
+    INFO BOX (FIXED PREMIUM)
+  ========================= */
+
+  .info-box {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+
+    background: rgba(20, 0, 0, 0.85);  /* 🔥 darker + no white effect */
+    border: 1px solid rgba(255, 215, 0, 0.6);
+    border-radius: 18px;
+
+    box-shadow: 0 0 25px rgba(255,215,0,0.2);
+
+    text-align: center;
+  }
+
+  .info-box h2 {
+    color: gold;
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+
+  .info-box p {
+    color: white;
+    font-size: 20px;
+    line-height: 2;
+  }
+
+  /* =========================
+    RESPONSIVE
+  ========================= */
+
+  @media (max-width: 900px) {
+    .trustee-card {
+      width: 45%;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .trustee-card {
+      width: 100%;
+    }
+  }
+
+/* =========================
+   FORMER TRUSTEES SECTION
+========================= */
+
+.former-trustees-section {
+
+  width: 100%;
+
+  padding: 20px 20px 50px;
+
+  box-sizing: border-box;
+}
+
+.former-trustees-box {
+
+  max-width: 900px;
+
+  margin: auto;
+
+  background: rgba(255,255,255,0.06);
+
+  border: 1px solid gold;
+
+  border-radius: 22px;
+
+  padding: 35px;
+
+  text-align: center;
+
+  box-shadow: 0 0 25px rgba(255,215,0,0.2);
+}
+
+/* HEADING */
+
+.former-trustees-box h2 {
+
+  color: gold;
+
+  font-size: 42px;
+
+  margin-bottom: 25px;
+
+  text-shadow: 0 0 12px rgba(255,215,0,0.4);
+}
+
+/* PARAGRAPH */
+
+.former-trustees-box p {
+
+  color: white;
+
+  font-size: 24px;
+
+  line-height: 2;
+
+  margin-bottom: 35px;
+}
+
+/* BUTTON */
+
+.former-trustees-button a {
+
+  display: inline-block;
+
+  text-decoration: none;
+
+  color: gold;
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+  padding: 18px 35px;
+
+  border-radius: 18px;
+
+  border: 2px solid gold;
+
+  background: rgba(255,215,0,0.08);
+
+  transition: 0.3s ease;
+
+  box-shadow: 0 0 20px rgba(255,215,0,0.15);
+}
+
+/* HOVER */
+
+.former-trustees-button a:hover {
+
+  background: gold;
+
+  color: #2a0000;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 0 35px rgba(255,215,0,0.4);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .former-trustees-box {
+
+    padding: 25px 18px;
+  }
+
+  .former-trustees-box h2 {
+
+    font-size: 32px;
+  }
+
+  .former-trustees-box p {
+
+    font-size: 20px;
+  }
+
+  .former-trustees-button a {
+
+    width: 100%;
+
+    font-size: 20px;
+  }
+
+}

@@ -1,0 +1,133 @@
+<nav class="main-navbar">
+
+  <!-- TOP BAR -->
+
+  <div class="navbar-top">
+
+    <!-- LOGO -->
+
+    <div
+      class="logo"
+      routerLink="/">
+
+      શ્રી સુરતી કંસારા પંચ શુભેચ્છક મંડળ
+
+    </div>
+
+    <!-- MOBILE MENU BUTTON -->
+
+    <div
+      class="menu-toggle"
+      (click)="menuOpen = !menuOpen">
+
+      ☰
+
+    </div>
+
+  </div>
+
+  <!-- MENU -->
+
+  <ul
+    class="nav-links"
+    [class.active]="menuOpen">
+
+    <!-- HOME -->
+
+    <li
+      *ngIf="showHome"
+      routerLink="/"
+      (click)="menuOpen = false">
+
+      Home
+
+    </li>
+
+    <!-- TEMPLE -->
+
+    <li
+      routerLink="/temple"
+      (click)="menuOpen = false">
+
+      Temple
+
+    </li>
+
+    <!-- GALLERY -->
+
+    <li
+      (click)="menuOpen = false">
+
+      Gallery
+
+    </li>
+
+    <!-- EVENTS -->
+
+    <li
+      routerLink="/events"
+      (click)="menuOpen = false">
+
+      Events
+
+    </li>
+
+    <!-- CONTACT -->
+
+    <li
+      routerLink="/contact"
+      (click)="menuOpen = false">
+
+      Contact
+
+    </li>
+
+    <!-- DROPDOWN -->
+
+    <div class="dropdown">
+
+      <a
+        routerLink="/about"
+        class="dropbtn">
+
+        About ▼
+
+      </a>
+
+      <div class="dropdown-content">
+
+        <a
+          routerLink="/about">
+
+          વંશનો ઇતિહાસ
+
+        </a>
+
+        <a
+          routerLink="/about/chhand-mandal">
+
+          શ્રી સુરતી કંસારા છંદ મંડળ
+
+        </a>
+
+        <a
+          routerLink="/about/mahilamandal">
+
+          શ્રી સુરતી કંસારા મહિલા મંડળ
+
+        </a>
+
+        <a
+          routerLink="/about/bhajan-mandal">
+
+          શ્રી સુરતી કંસારા ભજન મંડળ
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </ul>
+
+</nav>
